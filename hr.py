@@ -47,14 +47,14 @@ def compute_similarity(resume_texts, job_description):
 
 # ------------------- Streamlit UI ------------------- #
 
-st.set_page_config(page_title="👁️ Vibriss", layout="wide")
-st.title("👁️ Vibriss - AI-Powered Resume Screener")
+st.set_page_config(page_title="👁 Vibriss", layout="wide")
+st.title("👁 Vibriss - AI-Powered Resume Screener")
 st.write("This ATS enabled model intelligently score resumes to get the best recruits and exceptional talents.")
 st.write("It automatically score resumes based on a job description using TF-IDF and cosine similarity.")
 
 # --- Sidebar Branding ---
 st.sidebar.image("my_image.jpg", width=120)   
-st.sidebar.markdown("### 👁️ Vibriss AI")    
+st.sidebar.markdown("### 👁 Vibriss AI")    
 
 
 # Upload Job Description
@@ -66,7 +66,7 @@ st.sidebar.header("Upload Candidate Resumes")
 resume_files = st.sidebar.file_uploader("Upload Multiple Resumes (PDF/DOCX)", type=['pdf', 'docx'], accept_multiple_files=True)
 
 # Screening Button
-if st.sidebar.button("⚙️ Run Screening"):
+if st.sidebar.button("⚙ Run Screening"):
     if not jd_file or not resume_files:
         st.warning("Please provide both a job description and at least one resume.")
     else:
@@ -100,7 +100,7 @@ st.markdown("---")
 st.markdown("# About the Developer")
 # Display developer image
 st.image("my_image.jpg", width=150)
-st.markdown("## **Kajola Gbenga**")
+st.markdown("## *Kajola Gbenga*")
 
 st.markdown(
     """
